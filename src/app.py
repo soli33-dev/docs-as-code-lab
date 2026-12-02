@@ -1,7 +1,7 @@
-def add(a, b):
+ï»¿def add(a, b):
     return a + b
 
 def divide(a, b):
     if b == 0:
-        raise ValueError("„¥«¥­¨¥ ­  ­®«ì ­¥¢®§¬®¦­®")
+        raise ValueError("Ð”ÐµÐ»ÐµÐ½Ð¸Ðµ Ð½Ð° Ð½Ð¾Ð»ÑŒ Ð½ÐµÐ²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾")
     return a / b
